@@ -1,0 +1,14 @@
+{
+  "temp_junction_warn_c": 95.0,
+  "temp_junction_fail_c": 100.0,
+  "temp_edge_fail_c": 90.0,
+  "temp_mem_fail_c": 95.0,
+  "power_over_cap_pct": 5.0,
+  "ecc_ue_fail": 0,
+  "ecc_ce_warn_per_hour": 10,
+  "ecc_ce_fail_per_hour": 100,
+  "ecc_ce_rate_min_hours": 0.25,
+  "util_abs_tol_pct": 15.0,
+  "unexpected_throttle_sclk_drop_pct": 20.0,
+  "min_samples_per_phase": 5
+}

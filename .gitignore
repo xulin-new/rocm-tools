@@ -1,0 +1,4 @@
+scripts/mi_gpu_load
+*.o
+__pycache__/
+.pytest_cache/
